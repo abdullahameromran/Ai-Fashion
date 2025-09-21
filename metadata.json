@@ -1,0 +1,5 @@
+{
+  "name": "AI Fashion Studio",
+  "description": "Upload a product image, and our AI will generate professional fashion photos and a video featuring your product on a model.",
+  "requestFramePermissions": []
+}
